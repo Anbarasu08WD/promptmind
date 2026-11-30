@@ -1,0 +1,11 @@
+{% macro logo(cls="") %}<svg class="{{ cls }}" viewBox="0 0 32 32" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7c-3 0-4 1.5-4 4v2c0 2-1 3-3 3 2 0 3 1 3 3v2c0 2.5 1 4 4 4"/><path d="M20 7c3 0 4 1.5 4 4v2c0 2 1 3 3 3-2 0-3 1-3 3v2c0 2.5-1 4-4 4"/></svg>{% endmacro %}
+{% macro password_field(id="password", label="Password", autocomplete="current-password", meter=False) %}
+<div class="field">
+  <label for="{{ id }}">{{ label }}</label>
+  <div class="pw">
+    <input id="{{ id }}" name="{{ id }}" type="password" autocomplete="{{ autocomplete }}" required {% if meter %}data-meter="m-{{ id }}"{% endif %}>
+    <button type="button" class="pw-toggle" aria-label="Show password" aria-pressed="false">Show</button>
+  </div>
+  {% if meter %}<div class="meter" id="m-{{ id }}"><i></i></div><p class="hint">At least 10 characters with a letter and a number.</p>{% endif %}
+</div>
+{% endmacro %}

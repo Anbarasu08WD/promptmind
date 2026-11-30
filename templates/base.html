@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}PromptMind{% endblock %}</title>
+  <meta name="description" content="{% block desc %}A prompt library with version history, search by meaning, and real AI-assisted improvement.{% endblock %}">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body>
+  <noscript><p class="notice">PromptMind needs JavaScript to run.</p></noscript>
+  {% block body %}{% endblock %}
+  <div id="progress"></div>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <script src="/static/js/common.js"></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,13 @@
+{% from "_macros.html" import logo %}
+{% macro top() %}
+<header class="topbar"><div class="in">
+  <a class="brand" href="/">{{ logo() }} PromptMind</a>
+  <nav class="row"><a class="btn ghost small" href="/login">Sign in</a><a class="btn primary small" href="/signup">Create account</a></nav>
+</div></header>
+{% endmacro %}
+{% macro footer() %}
+<footer class="footer"><div class="in">
+  <span>&copy; {{ site.year }} {{ site.name }}</span>
+  <nav aria-label="Legal"><a href="/privacy">Privacy policy</a><a href="/terms">Terms of service</a></nav>
+</div></footer>
+{% endmacro %}

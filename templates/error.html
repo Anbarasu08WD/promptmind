@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% from "_macros.html" import logo %}
+{% block title %}{{ title }} | PromptMind{% endblock %}
+{% block body %}
+<main class="center-page"><div class="err-page enter">
+  <a class="brand" href="/">{{ logo() }} PromptMind</a>
+  <div class="code">{{ code }}</div>
+  <h1>{{ title }}</h1>
+  <p>{{ text }}</p>
+  <div class="row"><a class="btn primary" href="/app">Go to your library</a><a class="btn" href="/">Home page</a></div>
+</div></main>
+{% endblock %}

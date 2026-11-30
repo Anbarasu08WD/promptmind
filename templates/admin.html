@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% from "_macros.html" import logo %}
+{% block title %}Administration | PromptMind{% endblock %}
+{% block body %}
+<header class="topbar"><div class="in">
+  <span class="brand">{{ logo() }} PromptMind <span class="badge-admin">Admin</span></span>
+  <div class="row"><span class="muted" id="admin-email"></span><button class="btn small" id="admin-out" type="button">Sign out</button></div>
+</div></header>
+<main class="wrap" id="admin-view"><div class="skeleton"></div></main>
+{% endblock %}
+{% block scripts %}<script src="/static/js/admin.js"></script>{% endblock %}

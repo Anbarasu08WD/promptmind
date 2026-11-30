@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% from "_public.html" import top, footer with context %}
+{% block body %}
+{{ top() }}
+<main class="legal">
+  <h1>{% block h1 %}{% endblock %}</h1>
+  <p class="muted">Last updated: November 5, 2026</p>
+  {% block content %}{% endblock %}
+  {% if site.email %}<h2>Contact</h2><p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>{% endif %}
+</main>
+{{ footer() }}
+{% endblock %}

@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% from "_macros.html" import logo, password_field %}
+{% block title %}Create account | PromptMind{% endblock %}
+{% block body %}
+<main class="center-page"><div class="auth-card card">
+  <a class="brand" href="/">{{ logo() }} PromptMind</a>
+  <h1>Create your account</h1>
+  <p class="sub">Save prompts and find them again by what they do.</p>
+  <form data-form="signup" novalidate>
+    <p class="form-error" role="alert" hidden></p>
+    <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" maxlength="80" required></div>
+    <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+    {{ password_field("password", "Password", "new-password", True) }}
+    <button class="btn primary block" type="submit">Create account</button>
+  </form>
+  <p class="links">By creating an account you agree to the <a href="/terms">Terms</a> and <a href="/privacy">Privacy policy</a>.</p>
+  <p class="links">Already registered? <a href="/login">Sign in</a></p>
+</div></main>
+{% endblock %}
+{% block scripts %}<script src="/static/js/auth.js"></script>{% endblock %}

@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% from "_macros.html" import logo %}
+{% block title %}PromptMind{% endblock %}
+{% block body %}
+<div class="shell">
+  <aside class="side" id="side" aria-label="Main navigation">
+    <a class="brand" href="/app" data-link>{{ logo() }} PromptMind</a>
+    <nav id="nav" class="stack"></nav>
+    <div class="spacer"></div>
+    <div class="who"><b id="who-name"></b><span class="muted" id="who-email"></span><div class="row"><button class="btn ghost small" id="signout" type="button">Sign out</button></div></div>
+  </aside>
+  <main class="main">
+    <button class="btn menu-btn small" id="menuBtn" type="button" aria-label="Open menu">Menu</button>
+    <div id="view"></div>
+  </main>
+</div>
+{% endblock %}
+{% block scripts %}<script src="/static/js/app.js"></script>{% endblock %}

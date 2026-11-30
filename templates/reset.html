@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% from "_macros.html" import logo, password_field %}
+{% block title %}Choose a new password | PromptMind{% endblock %}
+{% block body %}
+<main class="center-page"><div class="auth-card card">
+  <a class="brand" href="/">{{ logo() }} PromptMind</a>
+  <h1>Choose a new password</h1>
+  <p class="sub">After saving, you will be signed out everywhere and can sign in with the new password.</p>
+  <form data-form="reset" novalidate>
+    <p class="form-error" role="alert" hidden></p>
+    <p class="form-ok" role="status" hidden></p>
+    {{ password_field("password", "New password", "new-password", True) }}
+    {{ password_field("confirm", "Repeat new password", "new-password") }}
+    <button class="btn primary block" type="submit">Save new password</button>
+  </form>
+  <p class="links"><a href="/login">Back to sign in</a></p>
+</div></main>
+{% endblock %}
+{% block scripts %}<script src="/static/js/auth.js"></script>{% endblock %}

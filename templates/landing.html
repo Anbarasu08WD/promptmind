@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% from "_public.html" import top, footer with context %}
+{% block title %}PromptMind: a library for the prompts you keep rewriting{% endblock %}
+{% block body %}
+{{ top() }}
+<main>
+  <section class="wrap hero">
+    <h1>A library for the prompts you keep rewriting.</h1>
+    <p>Save prompts with their history, find them again by describing what they do, and improve them with a real model before you use them.</p>
+    <div class="row"><a class="btn primary" href="/signup">Create an account</a><a class="btn" href="/login">Sign in</a></div>
+  </section>
+  <section class="wrap section">
+    <h2>What it does</h2>
+    <dl class="feature-grid">
+      <div><dt>Prompt health check</dt><dd>As you type, see which of seven ingredients are missing: role, task, context, format, constraints, example and variables.</dd></div>
+      <div><dt>Improve with side-by-side review</dt><dd>Rewrite a prompt with Gemini, then compare the old and new text line by line and accept only if you like it.</dd></div>
+      <div><dt>Version history and restore</dt><dd>Every save keeps the earlier text. Compare any version with the current one and restore it.</dd></div>
+      <div><dt>Search by keyword and by similarity</dt><dd>Results combine keyword ranking with vector similarity, so close wording and small typos still find the right prompt.</dd></div>
+      <div><dt>Variables you can fill and copy</dt><dd>Write {topic} or {tone} in a prompt, then fill the values in and copy the finished text.</dd></div>
+      <div><dt>Starter templates</dt><dd>Begin from plain, reusable templates for emails, code review, study questions and more.</dd></div>
+      <div><dt>Duplicate warning</dt><dd>Saving a prompt that closely matches one you can already see shows a heads-up first.</dd></div>
+      <div><dt>Command palette</dt><dd>Press Ctrl+K to jump to any prompt or page from the keyboard.</dd></div>
+      <div><dt>Playground</dt><dd>Run a prompt against Gemini and read the real response, with the response time and token counts it reports.</dd></div>
+      <div><dt>Collections, sharing and API</dt><dd>Group prompts, share them with your workspace or the public library, export everything, or use an API key.</dd></div>
+    </dl>
+  </section>
+  <section class="wrap section">
+    <h2>Your data</h2>
+    <p class="muted">Prompts are private unless you choose otherwise. When Gemini is enabled, the text you improve or run is sent to Google to get a result. You can export everything and delete your account from Settings. Details are in the <a href="/privacy">privacy policy</a>.</p>
+  </section>
+</main>
+{{ footer() }}
+{% endblock %}

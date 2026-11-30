@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% from "_macros.html" import logo %}
+{% block title %}Forgot password | PromptMind{% endblock %}
+{% block body %}
+<main class="center-page"><div class="auth-card card">
+  <a class="brand" href="/">{{ logo() }} PromptMind</a>
+  <h1>Reset your password</h1>
+  <p class="sub">Enter your email and we will send a link that works once for 30 minutes.</p>
+  <form data-form="forgot" novalidate>
+    <p class="form-error" role="alert" hidden></p>
+    <p class="form-ok" role="status" hidden></p>
+    <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+    <p class="notice info" id="dev-link" hidden></p>
+    <button class="btn primary block" type="submit">Send reset link</button>
+  </form>
+  <p class="links"><a href="/login">Back to sign in</a></p>
+</div></main>
+{% endblock %}
+{% block scripts %}<script src="/static/js/auth.js"></script>{% endblock %}

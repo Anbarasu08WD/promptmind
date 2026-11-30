@@ -1,0 +1,37 @@
+{% extends "_legal.html" %}
+{% block title %}Privacy policy | PromptMind{% endblock %}
+{% block h1 %}Privacy policy{% endblock %}
+{% block content %}
+<p>This policy explains what {{ site.name }} stores, why, who it is shared with, and how you can remove it. The product collects very little, so the policy is short.</p>
+
+<h2>What we store</h2>
+<ul>
+  <li>Account details: your name, your email address and a salted hash of your password. We never store the password itself.</li>
+  <li>Your content: prompts, their version history, tags, collections and any notes you add.</li>
+  <li>Activity you create: the search queries you run, Playground runs (the prompt sent and the response received), and the hashed form of API keys you generate. A full API key is shown once and not kept.</li>
+  <li>Security records: failed sign-in counts, short-lived hashed password-reset tokens, and a log of actions taken by site administrators.</li>
+</ul>
+
+<h2>Cookies</h2>
+<p>We set one cookie to keep you signed in: <code>pm_session</code> for regular accounts (up to 7 days) or <code>pm_admin</code> for administrators (up to 8 hours). Both are strictly necessary and cannot be read by page scripts. We do not use advertising, analytics or tracking cookies.</p>
+
+<h2>Third-party processing</h2>
+<p>When the operator has enabled Google Gemini, the text of a prompt is sent to the Gemini API in these cases: when you use Improve or auto-suggest, and when you run a prompt in the Playground. If the operator also enables Gemini search embeddings, prompt text is sent for indexing. Google processes that text under its own terms. Do not put passwords, secret keys or personal data about other people into prompts. If Gemini is not enabled, prompts are processed only on our servers with built-in rules.</p>
+<p>If an email service is configured, your email address and the reset link are passed to it to deliver password-reset messages. Fonts are served from our own domain, so visiting the site does not send your address to a font provider.</p>
+
+<h2>Who can see your prompts</h2>
+<p>A prompt marked Private is visible only to you. Team prompts are visible to members of your workspace. Public prompts are visible to every signed-in user and can be copied by them. You choose the visibility of each prompt. Site administrators can see account details (name, email, sign-in dates and counts of prompts) and can suspend or delete accounts, but the administration tools do not show the text of your prompts.</p>
+
+<h2>Your choices</h2>
+<ul>
+  <li>Export: Settings has links to download all of your prompts as JSON, CSV or Markdown.</li>
+  <li>Correction: you can change your name and password in Settings.</li>
+  <li>Deletion: Settings has a Delete account button. It permanently removes your account, your workspace and everything in it, including prompts, versions, runs and API keys.</li>
+</ul>
+
+<h2>Retention and security</h2>
+<p>Data is kept until you delete it or delete your account. Passwords are hashed with scrypt, sessions use signed HTTP-only cookies, repeated failed sign-ins temporarily lock an account, and the site should be served over HTTPS. No system is perfectly secure, so please tell us if you find a problem.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes in a meaningful way, we will update the date above.</p>
+{% endblock %}
